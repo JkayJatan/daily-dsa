@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/JkayJatan/daily-dsa/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/JkayJatan/daily-dsa/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/JkayJatan/daily-dsa/tree/master/0287-find-the-duplicate-number) |
+| [0347-top-k-frequent-elements](https://github.com/JkayJatan/daily-dsa/tree/master/0347-top-k-frequent-elements) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/JkayJatan/daily-dsa/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/JkayJatan/daily-dsa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/JkayJatan/daily-dsa/tree/master/0486-predict-the-winner) |
@@ -226,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/JkayJatan/daily-dsa/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/JkayJatan/daily-dsa/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/JkayJatan/daily-dsa/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/JkayJatan/daily-dsa/tree/master/0347-top-k-frequent-elements) |
 | [0424-longest-repeating-character-replacement](https://github.com/JkayJatan/daily-dsa/tree/master/0424-longest-repeating-character-replacement) |
 | [0525-contiguous-array](https://github.com/JkayJatan/daily-dsa/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/JkayJatan/daily-dsa/tree/master/0560-subarray-sum-equals-k) |
@@ -266,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/JkayJatan/daily-dsa/tree/master/0053-maximum-subarray) |
+| [0347-top-k-frequent-elements](https://github.com/JkayJatan/daily-dsa/tree/master/0347-top-k-frequent-elements) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/JkayJatan/daily-dsa/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/JkayJatan/daily-dsa/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/JkayJatan/daily-dsa/tree/master/3739-count-subarrays-with-majority-element-ii) |
@@ -290,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/JkayJatan/daily-dsa/tree/master/0347-top-k-frequent-elements) |
 | [1267-count-servers-that-communicate](https://github.com/JkayJatan/daily-dsa/tree/master/1267-count-servers-that-communicate) |
 | [2029-stone-game-ix](https://github.com/JkayJatan/daily-dsa/tree/master/2029-stone-game-ix) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/JkayJatan/daily-dsa/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -369,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/JkayJatan/daily-dsa/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/JkayJatan/daily-dsa/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/JkayJatan/daily-dsa/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/JkayJatan/daily-dsa/tree/master/0347-top-k-frequent-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/JkayJatan/daily-dsa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/JkayJatan/daily-dsa/tree/master/0628-maximum-product-of-three-numbers) |
 | [0977-squares-of-a-sorted-array](https://github.com/JkayJatan/daily-dsa/tree/master/0977-squares-of-a-sorted-array) |
@@ -521,6 +526,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/JkayJatan/daily-dsa/tree/master/0347-top-k-frequent-elements) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/JkayJatan/daily-dsa/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/JkayJatan/daily-dsa/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/JkayJatan/daily-dsa/tree/master/1882-process-tasks-using-servers) |
@@ -838,4 +844,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/JkayJatan/daily-dsa/tree/master/3934-smallest-unique-subarray) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/JkayJatan/daily-dsa/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/JkayJatan/daily-dsa/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
