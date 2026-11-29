@@ -223,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/JkayJatan/daily-dsa/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/JkayJatan/daily-dsa/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/JkayJatan/daily-dsa/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/JkayJatan/daily-dsa/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/JkayJatan/daily-dsa/tree/master/0424-longest-repeating-character-replacement) |
 | [0525-contiguous-array](https://github.com/JkayJatan/daily-dsa/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/JkayJatan/daily-dsa/tree/master/0560-subarray-sum-equals-k) |
@@ -364,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/JkayJatan/daily-dsa/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/JkayJatan/daily-dsa/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/JkayJatan/daily-dsa/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/JkayJatan/daily-dsa/tree/master/0242-valid-anagram) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/JkayJatan/daily-dsa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/JkayJatan/daily-dsa/tree/master/0628-maximum-product-of-three-numbers) |
 | [0977-squares-of-a-sorted-array](https://github.com/JkayJatan/daily-dsa/tree/master/0977-squares-of-a-sorted-array) |
@@ -399,6 +401,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/JkayJatan/daily-dsa/tree/master/0032-longest-valid-parentheses) |
 | [0076-minimum-window-substring](https://github.com/JkayJatan/daily-dsa/tree/master/0076-minimum-window-substring) |
 | [0115-distinct-subsequences](https://github.com/JkayJatan/daily-dsa/tree/master/0115-distinct-subsequences) |
+| [0242-valid-anagram](https://github.com/JkayJatan/daily-dsa/tree/master/0242-valid-anagram) |
 | [0301-remove-invalid-parentheses](https://github.com/JkayJatan/daily-dsa/tree/master/0301-remove-invalid-parentheses) |
 | [0424-longest-repeating-character-replacement](https://github.com/JkayJatan/daily-dsa/tree/master/0424-longest-repeating-character-replacement) |
 | [0678-valid-parenthesis-string](https://github.com/JkayJatan/daily-dsa/tree/master/0678-valid-parenthesis-string) |
