@@ -1,15 +1,15 @@
 class Solution {
 public:
     vector<vector<string>> groupAnagrams(vector<string>& strs) {
-        unordered_map<string,vector<string>> umap;
-        for(const auto& s : strs){
-            string sstring=s;
-            sort(sstring.begin(),sstring.end());
-            umap[sstring].push_back(s);
+        vector<vector<string>>ans;
+        unordered_map<string,vector<string>>group;
+        for(int i=0;i<strs.size();i++){
+            string curr=strs[i];
+            sort(curr.begin(),curr.end());
+            group[curr].push_back(strs[i]);
         }
-        vector<vector<string>> ans;
-        for(auto& pair : umap){
-            ans.push_back(pair.second);
+        for(auto &str:group){
+            ans.push_back(str.second);
         }
         return ans;
     }
